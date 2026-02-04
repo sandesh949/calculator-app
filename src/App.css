@@ -1,0 +1,90 @@
+* {
+  box-sizing: border-box;
+  font-family: system-ui, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #9b9f95;
+}
+
+/* Perfect center */
+ .app {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Bigger for laptop */
+.calculator {
+  width: 420px;
+  background: #67becd;
+  border-radius: 24px;
+  padding: 22px;
+  box-shadow: 0 20px 50px rgba(0,0,0,0.15);
+}
+
+/* Display */
+.display {
+  background: #f1f5f9;
+  padding: 20px;
+  border-radius: 16px;
+  margin-bottom: 18px;
+  text-align: right;
+}
+
+.input {
+  font-size: 1.4rem;
+  color: #64748b;
+  min-height: 26px;
+}
+
+.result {
+  font-size: 2.4rem;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+/* Buttons */
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+}
+
+button {
+  height: 64px;
+  border-radius: 16px;
+  border: none;
+  font-size: 1.4rem;
+  background: #e2e8f0;   /* light always */
+  color: #cbd5f5;
+  cursor: pointer;
+  transition: 0.12s ease;
+}
+
+button:hover {
+  background: #395ac7;
+}
+
+/* Special keys */
+.equals {
+  grid-column: span 2;
+  background: #4f46e5;
+  color: white;
+}
+
+.equals:hover {
+  background: #4338ca;
+}
+
+.clear {
+  background: #ef4444;
+  color: white;
+}
+
+.delete {
+  background: #f59e0b;
+  color: white;
+}
